@@ -1,0 +1,140 @@
+{
+
+	
+  "React component from filename": {
+    "prefix": "react",
+    "body": [
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <>",
+      "    </>",
+      "  )",
+      "}"
+    ],
+    "description": "Create a React component named after the current file"
+  },
+  "Authenticated Next.js page": {
+    "prefix": "auth",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  AuthenticatedLayout  from \"@/app/Layouts/AuthenticatedLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <AuthenticatedLayout>",
+      "      ${0}",
+      "    </AuthenticatedLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "Guest Next.js page": {
+    "prefix": "guest",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  GuestLayout  from \"@/app/Layouts/GuestLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <GuestLayout>",
+      "      ${0}",
+      "    </GuestLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "Settings Next.js page": {
+    "prefix": "settings",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  SettingsLayout  from \"@/app/Layouts/SettingsLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <SettingsLayout>",
+      "      ${0}",
+      "    </SettingsLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "Scorpion Next.js page": {
+    "prefix": "scorpion",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  ScorpionLayout  from \"@/app/Layouts/ScorpionLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <ScorpionLayout>",
+      "      ${0}",
+      "    </ScorpionLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "ID Next.js page": {
+    "prefix": "id",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  ScorpionIDLayout  from \"@/app/Layouts/ScorpionIDLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <ScorpionIDLayout>",
+      "      ${0}",
+      "    </ScorpionIDLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "PROFILE Next.js page": {
+    "prefix": "profile",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "import  ProfileLayout  from \"@/app/Layouts/ProfileLayout\";",
+      "export const metadata: Metadata = {",
+      "  title: \"${TM_FILENAME_BASE}\",",
+      "};",
+      "export default function ${TM_FILENAME_BASE}() {",
+      "  return (",
+      "    <ProfileLayout>",
+      "      ${0}",
+      "    </ProfileLayout>",
+      "  );",
+      "}"
+    ],
+    "description": "Create a Next.js App Router page with the authenticated layout and metadata"
+  },
+  "Scorpion UI Component TSX": {
+    "scope": "typescriptreact",
+    "prefix": "ui-component",
+    "body": [
+        "import type { ${TM_FILENAME_BASE}Props } from \"./${TM_FILENAME_BASE}.types\";",
+        "export function ${TM_FILENAME_BASE}({",
+        "}: ${TM_FILENAME_BASE}Props) {",
+        "    return (",
+        "        <>",
+        "        </>",
+        "    );",
+        "}"
+    ],
+    "description": "Scorpion UI React component"
+  }
+
+}

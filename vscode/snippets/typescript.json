@@ -1,0 +1,17 @@
+{
+
+	"Scorpion UI Component Types": {
+			"scope": "typescript",
+			"prefix": "ui-types",
+			"body": [
+					"import type { AnchorHTMLAttributes } from \"react\";",
+					"export interface ${TM_FILENAME_BASE/(.*)\\.types$/$1/}Props",
+					"    extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, \"\"> {",
+					"    ${0}",
+					"}"
+			],
+			"description": "Scorpion UI component TypeScript Props"
+	}
+	
+
+}

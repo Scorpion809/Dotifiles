@@ -1,0 +1,201 @@
+{
+    // Основные настройки редактора
+    "files.autoSave": "afterDelay",
+    "window.openFilesInNewWindow": "off",
+    "editor.tabSize": 2,
+    // "editor.folding": "false",
+    "editor.insertSpaces": false,
+    "editor.smoothScrolling": true,
+    "editor.minimap.enabled": false,
+    "editor.detectIndentation": true,
+    "editor.suggestSelection": "first",
+    "chat.commandCenter.enabled": false,
+    "chat.sessionSync.enabled": true,
+"github.copilot.chat.localIndex.enabled": true,
+    // Fonts
+    "editor.fontFamily": "JetBrains Mono, JetBrains Mono NL, Operator mono lig, Iosevka NFM, Monaspace Neon, Maple Mono, MonoLiza, Ubuntu Mono, DejaVu Sans Mono, Eira Code, monoki, Hasklig, PragmataPro, IBM Plex Mono, Victor Mono, Roboto Mono",
+    "editor.fontLigatures": true,
+    "editor.inlayHints.fontFamily": "JetBrains Mono",
+
+    // Terminal
+    "terminal.external.osxExec": "Terminal.app",
+    "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font Mon",
+    "terminal.integrated.fontSize": 16,
+    "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.lineHeight": 1.2,
+    "terminal.integrated.letterSpacing": 0,
+    "terminal.integrated.fontLigatures.enabled": true,
+
+    // "security.allowedUNCHosts": [
+    // 			"wsl.localhost"
+    // ],
+    //  Настройки переноса слов
+    "editor.wordWrap": "bounded",
+    "editor.wrappingIndent": "same",
+    "editor.wordWrapColumn": 178,
+    // Прокрутка за пределы последней строки
+    "editor.scrollBeyondLastLine": true,
+    // Связанные редактирования тегов
+    "editor.linkedEditing": true,
+    // Автоматические закрытие тегов
+    "html.autoClosingTags": true,
+    // "javascript.autoClosingTags": true,
+    // "typescript.autoClosingTags": true,
+    // Отображение символов
+    "editor.renderControlCharacters": false,
+    // Подстветка неоднозначных символов
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    // Быстрые подсказки
+    "editor.quickSuggestionsDelay": 0,
+    "html.completion.attributeDefaultValue": "singlequotes",
+  
+    // Cursor
+    "editor.cursorBlinking": "expand",
+    "editor.cursorStyle": "line-thin",
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    // Тема 
+    "workbench.colorTheme": "Alien Dark",
+    "editor.tabCompletion": "onlySnippets",
+    "chat.tools.terminal.outputLocation": "chat",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    // "chat.agentsControl.enabled": false,
+    "workbench.iconTheme": "quill-icons",
+    // "workbench.iconTheme": "quill-icons-minimal",
+    "editor.bracketPairColorization.enabled": false,
+    "editor.glyphMargin": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "window.density.editorTabHeight": "compact",
+    "editor.accessibilitySupport": "off",
+    "symbols.hidesExplorerArrows": false,
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.layoutControl.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.statusBar.visible": true,
+    "workbench.panel.showLabels": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.gotoLocation.multipleDefinitions": "goto",
+    "editor.stickyScroll.scrollWithEditor": false,
+    "workbench.tree.enableStickyScroll": false,
+    "editor.stickyScroll.enabled": false,
+    "files.defaultLanguage": "plaintext",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "workbench.editor.enablePreview": false,
+    "workbench.activityBar.location": "top",
+    "workbench.settings.applyToAllProfiles": [
+      "chat.sessionSync.enabled"
+    ],
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/__pycache__/**": true,
+        "**/.venv/**": true,
+        "**/venv/**": true,
+        "**/node_modules/**": true
+    },
+    "search.exclude": {
+        "**/__pycache__": true,
+        "**/.venv": true,
+        "**/venv": true,
+        "**/node_modules": true
+    },
+
+    // Copilot & Gtihub
+    "chat.agentSessions.showExternal": "none",
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "gitlens.graph.details.location": "auto",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.enable": {
+      "*": false,
+      "plaintext": false,
+      "markdown": false,
+      "scminput": false,
+      "html": false,
+      "css": true
+    },
+    "git.openRepositoryInParentFolders": "never",
+    "git.enableSmartCommit": true,
+    "chat.agentHost.remoteConnections": "githubEnvironment",
+    "chatgpt.localeOverride": "ru-RU",
+    "gitlens.views.commitDetails.files.layout": "tree",
+    "scm.showHistoryGraph": false,
+    "chat.editor.workingSet.enabled": false,
+    // Настройка форматирования
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+    },
+    "editor.inlineSuggest.enabled": true,
+    // Allow tabs to be resized when there is not enough space to display all tabs at once.
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.startupEditor": "newUntitledFile",
+    // Debug
+    "debug.toolBarLocation": "hidden",
+    "debug.focusWindowOnBreak": false,
+    "debug.showInlineBreakpointCandidates": false,
+    "debug.showBreakpointsInOverviewRuler": false,
+    // Explorer
+    "explorer.confirmDelete": false,
+    "explorer.compactFolders": false,
+    "explorer.confirmDragAndDrop": false,
+    // Python
+    "python.defaultInterpreterPath": "C:\\Users\\scorpion\\AppData\\Local\\Programs\\Python\\Python314\\",
+    "python.createEnvironment.trigger": "off",
+    // Расширение символы для Unicode Highlight
+    "editor.unicodeHighlight.allowedCharacters": {
+      "а": true,
+      "с": true,
+      "т": true,
+      "б": true,
+      "е": true,
+      "": true,
+    },
+    "editor.hideCursorInOverviewRuler": true,
+    "window.commandCenter": false,
+    "workbench.browser.showInTitleBar": false,
+    "files.exclude": {
+      "**/.git": false
+    },
+    "chat.editing.autoAcceptDelay": 3,
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "chat.permissions.default": "autoApprove",
+    "terminal.integrated.initialHint": false,
+    "chat.viewSessions.orientation": "stacked",
+    // "terminal.integrated.profiles.windows": {
+    //   "PowerShell": {
+    //     "source": "PowerShell",
+    //     "icon": "terminal-powershell"
+    //   },
+    //   "Command Prompt": {
+    //     "path": "C:\\WINDOWS\\System32\\cmd.exe",
+    //     "args": []
+    //   },
+    //   "Git Bash": {
+    //     "source": "Git Bash",
+    //     "icon": "terminal-git-bash"
+    //   }
+    // },
+    // "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    
+
+    // "database-client.autoSync": true,
+    // "workbench.editor.showTabs": "none",
+    // "workbench.editor.showTabs": "single"
+    // "tailwindcss-intellisense.trace.server": "messages",
+    // "tailwindCSS.suggestions": true,
+    // "tailwindCSS.experimental.configFile": null,
+    // "editor.quickSuggestions": {
+    // 	"strings": "on"
+    // }
+    // "workbench.colorTheme": "Alien Dark",
+    // "chat.agent.thinkingStyle": "none",
+    // "chat.agent.enabled": false,
+    // "chat.checkpoints.enabled": false,
+    // "chat.commandCenter.enabled": false,
+    // "chat.detectParticipant.enabled": false,
+    // "workbench.secondarySideBar.defaultVisibility": "hidden",
+    // "security.allowedUNCHosts": [
+    //     "wsl.localhost"
+    // ],
+}
