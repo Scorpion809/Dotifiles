@@ -109,10 +109,3 @@ vite
 
 ***
 vscode color picker
-
-***
-
-***
-
-
-***
